@@ -1,0 +1,2422 @@
+# ROLE
+
+Act as a **senior product designer, creative director, UX strategist, frontend architect, and conversion-focused web designer** specializing in premium B2B technology companies, AI companies, SaaS companies, cybersecurity companies, and modern digital agencies.
+
+You are working on an **EXISTING React + Vite + TypeScript website** for:
+
+# ARUVIXA TECH SOLUTIONS
+
+Do NOT rebuild the project from scratch.
+
+First, inspect the existing codebase, components, routes, styles, data files, assets, and current UI.
+
+Then **redesign and refactor the existing website in-place** into a highly polished, premium, production-quality website.
+
+The current functionality and content are generally good, but the **UI/UX currently looks amateur, generic, inconsistent, and insufficiently premium**.
+
+Your primary task is:
+
+> **Keep the business functionality and information architecture, but completely upgrade the visual design, UX, spacing, typography, responsive behavior, motion, hierarchy, interactions, and overall perceived quality.**
+
+The final website should look like it was designed by a **professional digital product/design agency**, not generated from a generic AI website template.
+
+---
+
+# IMPORTANT — DO NOT ASK ME QUESTIONS
+
+Do not ask me to choose:
+
+- colors
+- fonts
+- layouts
+- animations
+- component styles
+- spacing
+- card designs
+- responsive behavior
+- hero design
+- navigation design
+- section ordering
+- UI patterns
+- dark mode behavior
+
+Make those decisions yourself using the design direction below.
+
+If something is ambiguous, choose the solution that produces the most **premium, modern, credible B2B technology website**.
+
+Do not stop after giving recommendations.
+
+**Actually modify the codebase.**
+
+---
+
+# 1. FIRST — AUDIT THE EXISTING WEBSITE
+
+Before editing:
+
+1. Inspect the complete project structure.
+2. Inspect all existing routes.
+3. Inspect reusable components.
+4. Inspect current Tailwind/CSS configuration.
+5. Inspect current theme system.
+6. Inspect current typography.
+7. Inspect current animations.
+8. Inspect current responsive behavior.
+9. Inspect all existing data files.
+10. Inspect current images/assets.
+11. Identify duplicated components.
+12. Identify inconsistent spacing.
+13. Identify poor typography hierarchy.
+14. Identify generic AI-looking UI patterns.
+15. Identify broken mobile layouts.
+16. Identify excessive gradients, shadows, borders, or animations.
+17. Identify accessibility issues.
+18. Identify performance problems.
+19. Identify SEO problems.
+20. Identify components that should become reusable design-system components.
+
+Then create a short internal redesign plan and execute it.
+
+Do NOT delete useful functionality merely because the UI is being redesigned.
+
+---
+
+# 2. CORE DESIGN DIRECTION
+
+The new Aruvixa website should feel like a combination of:
+
+- premium technology company
+- modern AI startup
+- sophisticated digital agency
+- engineering company
+- enterprise software company
+
+Reference the **design principles** of high-quality products and companies such as:
+
+- Linear
+- Vercel
+- Stripe
+- Raycast
+- Framer
+- Apple
+- Notion
+- Ramp
+- modern cybersecurity companies
+- premium AI/SaaS landing pages
+
+DO NOT copy any of their designs.
+
+Use them only as inspiration for:
+
+- visual hierarchy
+- whitespace
+- typography
+- navigation
+- motion
+- interaction quality
+- content density
+- product storytelling
+- responsive behavior
+
+The final design must have its own Aruvixa identity.
+
+---
+
+# 3. VISUAL PERSONALITY
+
+The website must communicate:
+
+**Intelligent  
+Modern  
+Reliable  
+Technical  
+Premium  
+Confident  
+Human  
+Fast  
+Future-focused**
+
+Avoid making it look:
+
+- childish
+- overly colorful
+- template-like
+- corporate-government style
+- overly futuristic
+- cyberpunk
+- gaming-like
+- cluttered
+- overly glassmorphic
+- full of random gradients
+- full of floating blobs
+- like a generic AI-generated SaaS landing page
+
+---
+
+# 4. DARK-FIRST DESIGN
+
+Make **DARK MODE the primary/default visual experience**.
+
+The site should open in a sophisticated dark theme.
+
+Use light mode as an optional theme toggle.
+
+Do NOT simply invert the light theme.
+
+Create two properly designed themes.
+
+## DARK THEME
+
+Primary background:
+
+#050914
+
+Secondary background:
+
+#08111F
+
+Elevated surface:
+
+#0D1728
+
+Card surface:
+
+#101C30
+
+Border:
+
+rgba(255,255,255,0.08)
+
+Primary text:
+
+#F8FAFC
+
+Secondary text:
+
+#94A3B8
+
+Muted text:
+
+#64748B
+
+Primary brand blue:
+
+#3B82F6
+
+Deep brand blue:
+
+#1664F5
+
+Purple:
+
+#8B5CF6
+
+Green:
+
+#10B981
+
+Orange:
+
+#F97316
+
+Use gradients extremely carefully.
+
+Example:
+
+blue glow:
+
+rgba(59,130,246,0.15)
+
+purple glow:
+
+rgba(139,92,246,0.12)
+
+The background should remain predominantly dark and calm.
+
+---
+
+# 5. LIGHT THEME
+
+Light mode should use:
+
+Background:
+
+#F8FAFC
+
+Secondary:
+
+#F1F5F9
+
+Cards:
+
+#FFFFFF
+
+Text:
+
+#0A1F44
+
+Secondary text:
+
+#475569
+
+Borders:
+
+#E2E8F0
+
+Primary blue:
+
+#1664F5
+
+Do not make light mode look like a completely different website.
+
+It should be the same design system with an alternate surface palette.
+
+---
+
+# 6. TYPOGRAPHY
+
+Use:
+
+**Plus Jakarta Sans**
+
+or
+
+**Inter**
+
+Prefer Plus Jakarta Sans if technically convenient.
+
+Typography must be dramatically improved.
+
+Use a clear type scale.
+
+Desktop hero:
+
+approximately 64–84px
+
+Tablet hero:
+
+approximately 48–64px
+
+Mobile hero:
+
+approximately 38–48px
+
+Body:
+
+16–18px
+
+Small labels:
+
+12–14px
+
+Section headings:
+
+42–60px desktop
+
+32–42px mobile
+
+Use:
+
+- tight headline line-height
+- carefully controlled letter spacing
+- strong weight contrast
+- restrained uppercase labels
+- readable body width
+
+Do NOT make every heading huge.
+
+Create hierarchy.
+
+---
+
+# 7. DESIGN SYSTEM
+
+Create a reusable design system.
+
+Centralize:
+
+- colors
+- spacing
+- typography
+- border radius
+- shadows
+- transitions
+- container widths
+- breakpoints
+- dark/light theme variables
+
+Create reusable components where appropriate:
+
+- Button
+- Container
+- SectionHeader
+- Badge
+- Card
+- GlassCard
+- ServiceCard
+- WorkCard
+- MagneticButton
+- AnimatedCounter
+- Reveal
+- Logo
+- Navbar
+- Footer
+- MobileMenu
+- Breadcrumb
+- FAQ
+- CTASection
+- ContactForm
+- ThemeToggle
+- ScrollProgress
+
+Do not create dozens of tiny unnecessary components.
+
+Components should be reusable and meaningful.
+
+---
+
+# 8. LAYOUT SYSTEM
+
+Use a sophisticated responsive layout.
+
+Maximum content width:
+
+approximately 1200–1400px.
+
+Use fluid spacing.
+
+Avoid excessive full-width content.
+
+Sections should breathe.
+
+Desktop:
+
+12-column grid where appropriate.
+
+Tablet:
+
+8-column/grid adaptations.
+
+Mobile:
+
+1-column layout.
+
+Use CSS Grid and Flexbox intelligently.
+
+Use container queries where useful for reusable cards/components.
+
+Never rely exclusively on viewport breakpoints for component layout.
+
+---
+
+# 9. NAVBAR — MAJOR REDESIGN
+
+Create a premium floating/sticky navigation.
+
+Desktop:
+
+- transparent at top
+- becomes a translucent dark glass surface after scrolling
+- subtle blur
+- subtle border
+- subtle shadow
+- smooth transition
+
+Structure:
+
+Logo | Services | Our Works | About | Team | Gallery | Insights | Contact | CTA
+
+CTA:
+
+**Get in Touch**
+
+Phone number may appear subtly on larger screens.
+
+Do not overcrowd the navbar.
+
+Services should have a sophisticated dropdown/mega-menu.
+
+The dropdown should show:
+
+Software Development  
+Digital Marketing  
+AI Tools & Solutions  
+Cyber Security Support
+
+Each item should include:
+
+icon  
+short description  
+accent color
+
+Use subtle hover transitions.
+
+---
+
+# 10. MOBILE NAVIGATION
+
+Mobile navbar must feel premium.
+
+Use:
+
+Logo + menu button.
+
+When opened:
+
+- slide/fade drawer
+- dark background
+- large touch targets
+- clear hierarchy
+- accordion for Services
+- CTA
+- phone
+- WhatsApp
+- theme toggle
+
+Drawer should animate smoothly.
+
+Minimum touch target:
+
+44px.
+
+Prevent body scroll while drawer is open.
+
+Close with:
+
+- X button
+- overlay
+- Escape key
+
+---
+
+# 11. HERO SECTION — COMPLETE REDESIGN
+
+This is one of the most important parts.
+
+Do NOT create a generic centered hero.
+
+Create a sophisticated asymmetric hero.
+
+Suggested structure:
+
+LEFT:
+
+small eyebrow:
+
+TECHNOLOGY • AUTOMATION • GROWTH
+
+Large headline:
+
+Technology That  
+Moves Your  
+<span>Business Forward.</span>
+
+Supporting paragraph:
+
+We build smart digital solutions that help businesses grow, automate and reach more people in a digital world.
+
+CTA row:
+
+Book a Free Consultation
+
+View Our Works
+
+Below CTA:
+
+small trust/availability indicator:
+
+Available for new projects
+
+RIGHT:
+
+Create a sophisticated abstract technology visual using:
+
+- CSS
+- SVG
+- gradients
+- grid lines
+- animated nodes
+- subtle orbital paths
+- abstract interface panels
+- code/data motifs
+- AI/network visual language
+
+Do NOT use random stock images.
+
+Do NOT use generic 3D blobs.
+
+The visual should feel like:
+
+**digital systems + automation + intelligence**
+
+rather than a random futuristic illustration.
+
+---
+
+# 12. HERO MOTION
+
+Use subtle motion.
+
+Possible animations:
+
+- glowing node movement
+- slow orbital lines
+- subtle grid movement
+- interface panel floating
+- text reveal
+- CTA hover
+- small cursor-like indicator
+
+Everything must be restrained.
+
+No aggressive animations.
+
+No infinite bouncing.
+
+No excessive parallax.
+
+Motion should communicate sophistication.
+
+Respect:
+
+prefers-reduced-motion.
+
+---
+
+# 13. SCROLL EXPERIENCE
+
+Implement a polished scroll experience.
+
+Use:
+
+- smooth anchor scrolling
+- subtle reveal animations
+- staggered card reveals
+- section transitions
+- active navigation state
+- scroll progress indicator
+- subtle background movement
+- occasional sticky storytelling sections
+
+Do NOT scroll-jack the website.
+
+Normal browser scrolling must remain intact.
+
+Use CSS scroll-driven animations where appropriate and Framer Motion where it provides real value.
+
+Do not animate everything.
+
+The general principle:
+
+**Static by default → motion when it improves comprehension.**
+
+---
+
+# 14. SCROLL PROGRESS
+
+Add a very subtle progress indicator at the top of the page.
+
+It should:
+
+- be 2–3px high
+- use brand blue
+- show reading progress
+- never distract
+
+---
+
+# 15. MICRO-INTERACTIONS
+
+Every important interactive element should feel alive.
+
+Buttons:
+
+- subtle hover lift
+- slight glow
+- smooth color transition
+- arrow movement
+
+Cards:
+
+- slight translateY
+- subtle border highlight
+- subtle shadow/glow
+
+Links:
+
+- animated underline or arrow
+
+Icons:
+
+- subtle movement where appropriate
+
+Do not overanimate.
+
+Avoid:
+
+- excessive scale
+- huge rotations
+- bouncing icons
+- flashy gradients
+
+---
+
+# 16. BUTTON SYSTEM
+
+Create three button types.
+
+## Primary
+
+Blue filled button.
+
+Example:
+
+Book a Free Consultation →
+
+## Secondary
+
+Transparent/outline button.
+
+Example:
+
+View Our Works →
+
+## Ghost
+
+Minimal text button with arrow.
+
+Buttons should have:
+
+- minimum 44px height
+- rounded-xl
+- strong focus state
+- keyboard accessibility
+- smooth hover
+- disabled state
+
+---
+
+# 17. SERVICE SECTION
+
+Redesign services into a premium bento-style section.
+
+Heading:
+
+Everything You Need to Build, Grow & Protect
+
+Four main service cards:
+
+Software Development  
+Digital Marketing  
+AI Tools & Solutions  
+Cyber Security Support
+
+Each card should have:
+
+- unique accent
+- icon
+- short description
+- service list
+- arrow
+- subtle background visual
+- hover interaction
+
+Use different visual treatments.
+
+Software:
+
+blue
+
+Marketing:
+
+purple
+
+AI:
+
+green
+
+Cybersecurity:
+
+orange
+
+Do not simply use four identical cards with different colors.
+
+---
+
+# 18. SERVICE CARD INTERACTION
+
+On hover:
+
+- card slightly lifts
+- accent border becomes visible
+- icon changes state
+- background glow appears
+- arrow moves
+
+Keep it subtle.
+
+On mobile:
+
+do not depend on hover.
+
+---
+
+# 19. BENTO DESIGN
+
+Use bento layouts selectively.
+
+Do NOT turn every section into cards.
+
+Use bento layouts for:
+
+- capabilities
+- Why Aruvixa
+- AI capabilities
+- technology stack
+- process
+- selected work
+
+Avoid bento layouts for:
+
+- long-form text
+- legal pages
+- contact forms
+- FAQ-heavy pages
+
+---
+
+# 20. "WHY ARUVIXA" SECTION
+
+Create a premium editorial/bento layout.
+
+Four concepts:
+
+Customized Solutions  
+End-to-End Support  
+Modern Technology  
+Your Growth Partner
+
+Instead of four boring equal cards:
+
+Create an asymmetric layout.
+
+One large feature block.
+
+Three smaller supporting blocks.
+
+Use subtle visual motifs.
+
+Example:
+
+Large card:
+
+"Built around your business."
+
+Small cards:
+
+Modern technology  
+Continuous support  
+Growth focused
+
+---
+
+# 21. PROCESS SECTION
+
+Create a horizontal storytelling process on desktop:
+
+01 Discover  
+02 Design  
+03 Build  
+04 Support
+
+As the user scrolls:
+
+the active stage highlights.
+
+Use:
+
+- connecting line
+- progress animation
+- active number
+- short explanation
+
+On mobile:
+
+convert to vertical timeline.
+
+---
+
+# 22. WORKS / PORTFOLIO
+
+Make portfolio one of the strongest sections.
+
+Instead of generic cards, create visual project showcases.
+
+Each project card should contain:
+
+category
+
+project title
+
+short description
+
+technology tags
+
+visual placeholder
+
+arrow
+
+Sample Project badge
+
+Use large visual blocks.
+
+Example layout:
+
+Project 01 — Business Management Platform
+
+large visual
+
+Project 02 — AI Customer Assistant
+
+medium visual
+
+Project 03 — E-commerce Platform
+
+etc.
+
+Use asymmetric layouts.
+
+---
+
+# 23. PORTFOLIO FILTER
+
+Categories:
+
+All  
+Software  
+Digital Marketing  
+AI  
+Cyber Security
+
+Filters should animate smoothly.
+
+Use layout transitions.
+
+Do not make filters look like boring HTML buttons.
+
+---
+
+# 24. PROJECT DETAIL PAGE
+
+Create a premium case-study layout.
+
+Top:
+
+category
+
+project title
+
+short summary
+
+large visual
+
+Then:
+
+01 Problem
+
+02 Approach
+
+03 Solution
+
+04 Technology
+
+05 Results
+
+06 Gallery
+
+Use editorial typography.
+
+For placeholder projects:
+
+show:
+
+"Sample Project"
+
+and:
+
+"[Replace with real result]"
+
+Never invent:
+
+- client names
+- statistics
+- awards
+- logos
+- testimonials
+
+---
+
+# 25. TRUST / CREDIBILITY SECTION
+
+Because Aruvixa is a technology company, add a restrained credibility section.
+
+Possible content:
+
+Technology
+
+Automation
+
+AI
+
+Security
+
+Growth
+
+Do NOT invent client logos.
+
+Instead use:
+
+"Capabilities built for modern businesses"
+
+with technology-style visual indicators.
+
+---
+
+# 26. AI SECTION
+
+Make AI visually distinctive.
+
+Create a section that communicates:
+
+AI that works with your business.
+
+Show:
+
+Input → Intelligence → Automation → Outcome
+
+Example visual:
+
+Business Data
+
+↓
+
+AI Processing
+
+↓
+
+Decision / Prediction
+
+↓
+
+Automated Action
+
+Use subtle animated connectors.
+
+This should look like an actual system architecture, not an AI stock illustration.
+
+---
+
+# 27. CYBER SECURITY SECTION
+
+Use a darker security-oriented visual.
+
+Show conceptual elements:
+
+Shield
+
+Network
+
+Monitoring
+
+Threat detection
+
+Backup
+
+Compliance
+
+Use orange as accent.
+
+Avoid stereotypical:
+
+- hacker hoodies
+- green Matrix code
+- padlocks everywhere
+
+Make it enterprise-grade.
+
+---
+
+# 28. TESTIMONIALS
+
+If there are no genuine testimonials in the data:
+
+DO NOT invent testimonials.
+
+Instead show:
+
+"Client stories coming soon"
+
+or replace the section with:
+
+"Built for real business problems"
+
+Never create fake social proof.
+
+---
+
+# 29. FAQ
+
+Create a polished accordion.
+
+Only one or a small number should be expanded at a time.
+
+Animate:
+
+height
+
+opacity
+
+icon rotation
+
+Ensure keyboard accessibility.
+
+---
+
+# 30. CTA SECTION
+
+The final CTA should be visually strong.
+
+Headline:
+
+Turn Your Ideas Into Real Solutions.
+
+Supporting text:
+
+Let's discuss what you're building, what you're trying to improve, and where technology can help.
+
+Primary:
+
+Get in Touch
+
+Secondary:
+
+WhatsApp Us
+
+Design:
+
+deep navy/dark section
+
+subtle blue radial glow
+
+very subtle grid
+
+large typography
+
+premium whitespace
+
+---
+
+# 31. CONTACT PAGE
+
+Make the contact page feel premium, not like a generic form.
+
+Two-column desktop layout.
+
+LEFT:
+
+Let's build something useful.
+
+phone
+
+email
+
+WhatsApp
+
+website
+
+availability
+
+RIGHT:
+
+contact form
+
+Fields:
+
+Name
+
+Email
+
+Phone
+
+Service
+
+Budget
+
+Message
+
+UTM tracking
+
+Submit:
+
+Send Enquiry →
+
+Use validation.
+
+Loading state.
+
+Success state.
+
+Error state.
+
+Never use browser alert().
+
+---
+
+# 32. FLOATING WHATSAPP
+
+Every page:
+
+bottom-right floating WhatsApp button.
+
+Use:
+
+WhatsApp icon
+
+tooltip:
+
+Chat with us
+
+On hover:
+
+small expansion.
+
+On mobile:
+
+keep it accessible but don't overlap the mobile bottom action bar.
+
+---
+
+# 33. MOBILE BOTTOM ACTION BAR
+
+On small screens add:
+
+Call
+
+WhatsApp
+
+Get Started
+
+fixed bottom bar.
+
+Make sure it doesn't hide content.
+
+Add safe-area padding for iPhones.
+
+---
+
+# 34. ABOUT PAGE
+
+Make About feel like a real company story.
+
+Sections:
+
+Hero
+
+Our Story
+
+Mission
+
+Vision
+
+Values
+
+Why Choose Us
+
+Journey
+
+CTA
+
+Use editorial layouts rather than repetitive cards.
+
+---
+
+# 35. TEAM PAGE
+
+Team is currently empty.
+
+Do NOT create fake people.
+
+If team array is empty:
+
+show a beautiful empty state:
+
+"Meet our team — coming soon"
+
+with:
+
+Join our team
+
+Contact us
+
+Once data is added, cards should automatically render.
+
+---
+
+# 36. GALLERY
+
+Create premium masonry gallery.
+
+Filters:
+
+All
+
+Projects
+
+Technology
+
+Team
+
+Events
+
+Placeholder blocks until real images are added.
+
+Lightbox:
+
+- next
+- previous
+- close
+- Escape
+- swipe mobile
+
+Do not load missing images.
+
+Use graceful placeholders.
+
+---
+
+# 37. BLOG / INSIGHTS
+
+Create a premium editorial blog design.
+
+Avoid generic blog cards.
+
+Use:
+
+featured article
+
+category
+
+reading time
+
+date
+
+title
+
+excerpt
+
+arrow
+
+Three placeholder articles.
+
+Make the article page typography highly readable.
+
+---
+
+# 38. FOOTER
+
+Premium multi-column footer.
+
+Column 1:
+
+Aruvixa Tech Solutions
+
+Technology That Moves Your Business Forward.
+
+Column 2:
+
+Services
+
+Column 3:
+
+Company
+
+Column 4:
+
+Contact
+
+Bottom:
+
+© Aruvixa Tech Solutions
+
+Privacy
+
+Terms
+
+Social icons
+
+Keep footer spacious.
+
+---
+
+# 39. LOGO
+
+Create reusable:
+
+<Logo />
+
+It must load:
+
+/public/logo.png
+
+Fallback:
+
+ARUVIXA TECH SOLUTIONS
+
+with simple cloud/technology icon.
+
+Optional:
+
+/public/logo-dark.png
+
+Add a comment explaining exactly how to replace the logo.
+
+Never show broken image icons.
+
+---
+
+# 40. THEME SYSTEM
+
+Implement real theme switching.
+
+Default:
+
+dark.
+
+Persist preference in localStorage.
+
+Support:
+
+Dark
+
+Light
+
+System if practical.
+
+Theme transition should be smooth but subtle.
+
+Do not flash the wrong theme on page load.
+
+---
+
+# 41. RESPONSIVE REQUIREMENTS
+
+The site must work perfectly at:
+
+360px
+
+375px
+
+390px
+
+414px
+
+480px
+
+768px
+
+820px
+
+1024px
+
+1280px
+
+1440px
+
+1600px
+
+1920px+
+
+Test all layouts mentally and structurally.
+
+Specifically check:
+
+- hero
+- navbar
+- dropdown
+- cards
+- grids
+- forms
+- tables
+- footer
+- modal
+- lightbox
+- timeline
+- CTA
+- typography
+
+No horizontal scrolling.
+
+No clipped text.
+
+No overlapping buttons.
+
+No overflowing animations.
+
+No elements wider than viewport.
+
+---
+
+# 42. MOBILE DESIGN IS NOT AN AFTERTHOUGHT
+
+On mobile:
+
+- reduce visual density
+- simplify decorative elements
+- stack sections intelligently
+- use large touch targets
+- preserve hierarchy
+- avoid tiny text
+- avoid excessive animation
+- simplify complex bento layouts
+- turn horizontal timelines vertical
+- turn multi-column cards into one column
+- keep CTA visible
+
+Do not simply shrink desktop.
+
+Actually redesign layouts for mobile.
+
+---
+
+# 43. ACCESSIBILITY
+
+Follow WCAG AA principles.
+
+Ensure:
+
+- keyboard navigation
+- visible focus rings
+- semantic HTML
+- aria labels
+- proper button elements
+- proper form labels
+- alt text
+- sufficient contrast
+- logical heading hierarchy
+- accessible modal
+- accessible navigation
+- accessible accordion
+- Escape key behavior
+
+Respect:
+
+prefers-reduced-motion.
+
+If reduced motion is enabled:
+
+- disable parallax
+- disable decorative continuous animations
+- reduce transition duration
+- keep functional state transitions
+
+Motion should never be necessary to understand content.
+
+---
+
+# 44. PERFORMANCE
+
+Keep the website fast.
+
+Avoid unnecessary libraries.
+
+Do not add:
+
+- Three.js
+- heavy WebGL
+- huge animation packages
+- autoplay videos
+- external stock images
+
+unless absolutely necessary.
+
+Prefer:
+
+CSS
+
+SVG
+
+Framer Motion
+
+native browser APIs
+
+Use:
+
+lazy loading
+
+route-level code splitting
+
+optimized assets
+
+minimal JavaScript
+
+Avoid layout shift.
+
+---
+
+# 45. ANIMATION PRINCIPLES
+
+Use animations in three categories:
+
+## Entrance
+
+fade + translate
+
+## Interaction
+
+hover / press / focus
+
+## Storytelling
+
+scroll-based section transitions
+
+Avoid:
+
+constant movement everywhere.
+
+Animation should answer:
+
+"Why is this moving?"
+
+If there is no good answer, remove it.
+
+---
+
+# 46. IMPORTANT — AVOID AI-GENERATED WEBSITE LOOK
+
+This is extremely important.
+
+Do NOT use the common AI-generated website formula:
+
+Huge gradient sphere  
++ centered headline  
++ three cards  
++ blue/purple gradient  
++ floating blobs  
++ random glass cards  
++ generic icons  
++ excessive rounded corners  
++ random abstract shapes
+
+That look is NOT acceptable.
+
+The website should have:
+
+- strong editorial hierarchy
+- intentional composition
+- asymmetric layouts
+- controlled visual rhythm
+- restrained decoration
+- strong typography
+- meaningful motion
+- clear conversion paths
+
+---
+
+# 47. SPACING
+
+Use generous whitespace.
+
+Desktop sections:
+
+approximately 100–160px vertical spacing.
+
+Tablet:
+
+80–120px.
+
+Mobile:
+
+64–96px.
+
+Do not make every section equally tall.
+
+Spacing should follow content hierarchy.
+
+---
+
+# 48. BORDER RADIUS
+
+Use consistent radius system.
+
+Small:
+
+8px
+
+Medium:
+
+12px
+
+Large:
+
+16px
+
+Hero/large cards:
+
+20–28px
+
+Avoid excessive pill-shaped UI.
+
+Pills should only be used for:
+
+- badges
+- tags
+- status
+- filters
+
+---
+
+# 49. SHADOWS
+
+Dark mode:
+
+avoid heavy black shadows.
+
+Use subtle elevation through:
+
+- border
+- background difference
+- glow
+- blur
+- extremely soft shadow
+
+Light mode:
+
+use soft shadows.
+
+Avoid obvious card shadows everywhere.
+
+---
+
+# 50. GLASSMORPHISM
+
+Use glass only where it improves hierarchy.
+
+Good locations:
+
+navbar
+
+floating controls
+
+some hero elements
+
+selected overlays
+
+Bad locations:
+
+every card
+
+every section
+
+every button
+
+Do not turn the website into a glassmorphism demo.
+
+---
+
+# 51. ICONOGRAPHY
+
+Use lucide-react.
+
+Keep icon stroke width consistent.
+
+Do not mix icon styles.
+
+Icons should support meaning, not decorate every sentence.
+
+---
+
+# 52. DATA ARCHITECTURE
+
+Keep content editable.
+
+Use:
+
+src/config/company.ts
+
+src/data/services.ts
+
+src/data/works.ts
+
+src/data/team.ts
+
+src/data/gallery.ts
+
+src/data/blog.ts
+
+src/data/faqs.ts
+
+etc.
+
+Do not hardcode repeated business information throughout components.
+
+---
+
+# 53. COMPANY INFORMATION
+
+Use everywhere:
+
+Phone:
+
++91 82484 52675
+
+Tel:
+
+tel:+918248452675
+
+WhatsApp:
+
+https://wa.me/918248452675
+
+Email:
+
+aruvixa@aruvixa.com
+
+Website:
+
+www.aruvixa.com
+
+Tagline:
+
+Technology That Moves Your Business Forward
+
+Secondary:
+
+Ideas • Automation • Growth • Together
+
+Footer:
+
+Smart solutions for a brighter tomorrow
+
+Social links should remain configurable placeholders.
+
+Keep everything in:
+
+src/config/company.ts
+
+---
+
+# 54. SEO
+
+Maintain:
+
+React Helmet Async
+
+Unique:
+
+title
+
+description
+
+canonical
+
+Open Graph
+
+Twitter metadata
+
+JSON-LD
+
+Organization schema
+
+Service schema
+
+FAQ schema
+
+Breadcrumb schema where useful
+
+One H1 per page.
+
+Clean URLs.
+
+robots.txt
+
+sitemap.xml
+
+---
+
+# 55. CONVERSION OPTIMIZATION
+
+Every page should have a clear next action.
+
+Primary conversion:
+
+Get in Touch
+
+Secondary:
+
+View Our Works
+
+Service pages:
+
+Free 30-minute consultation
+
+Contact page:
+
+Send Enquiry
+
+Mobile:
+
+Call
+
+WhatsApp
+
+Do not use too many competing CTAs.
+
+---
+
+# 56. TRUST WITHOUT FAKE CLAIMS
+
+Never fabricate:
+
+clients
+
+awards
+
+statistics
+
+revenue
+
+employees
+
+testimonials
+
+certifications
+
+partnerships
+
+case-study results
+
+Instead use honest placeholders.
+
+---
+
+# 57. EXISTING CONTENT
+
+Preserve useful existing content.
+
+Improve wording only when necessary for:
+
+- clarity
+- grammar
+- professionalism
+- conversion
+- consistency
+
+Do not arbitrarily change business facts.
+
+---
+
+# 58. ROUTING
+
+Keep React Router.
+
+Routes should include:
+
+/
+
+ /services
+
+ /services/software-development
+
+ /services/digital-marketing
+
+ /services/ai-solutions
+
+ /services/cyber-security
+
+ /works
+
+ /works/:slug
+
+ /about
+
+ /team
+
+ /gallery
+
+ /insights
+
+ /insights/:slug
+
+ /contact
+
+ /privacy
+
+ /terms
+
+ *
+
+---
+
+# 59. FORM ARCHITECTURE
+
+Use one:
+
+sendLead()
+
+function.
+
+It should support:
+
+configurable endpoint through environment variable.
+
+Example:
+
+VITE_LEAD_ENDPOINT
+
+Compatible with:
+
+Web3Forms
+
+Formspree
+
+future Google Sheets integration.
+
+Capture:
+
+UTM source
+
+UTM medium
+
+UTM campaign
+
+UTM term
+
+UTM content
+
+landing page
+
+referrer
+
+timestamp
+
+---
+
+# 60. ERROR HANDLING
+
+No raw errors.
+
+Forms:
+
+loading
+
+success
+
+error
+
+empty states
+
+404
+
+missing images
+
+missing team members
+
+missing gallery images
+
+must all have polished UI.
+
+---
+
+# 61. PAGE TRANSITIONS
+
+Use subtle route transitions.
+
+Do NOT create slow cinematic page transitions.
+
+Navigation should feel immediate.
+
+Use opacity/transform only.
+
+---
+
+# 62. CURSOR EFFECTS
+
+Desktop only.
+
+If you add a custom cursor:
+
+make it extremely subtle.
+
+Never replace the normal cursor entirely.
+
+Do not implement flashy cursor trails.
+
+Mobile:
+
+disable cursor effects.
+
+---
+
+# 63. HOVER EFFECTS
+
+Never make critical content dependent on hover.
+
+Everything must work with:
+
+touch
+
+keyboard
+
+mouse
+
+---
+
+# 64. SCROLL REVEAL
+
+Use a reusable Reveal component.
+
+Animation:
+
+opacity 0 → 1
+
+translateY 20–30px → 0
+
+Duration:
+
+approximately 500–700ms
+
+Ease:
+
+smooth custom easing.
+
+Stagger children slightly.
+
+Do not animate every element independently.
+
+---
+
+# 65. HERO TEXT ANIMATION
+
+Headline can reveal in:
+
+small grouped lines.
+
+Example:
+
+Technology That
+
+Moves Your
+
+Business Forward.
+
+Do not animate individual characters unless it remains performant and accessible.
+
+---
+
+# 66. SECTION LABELS
+
+Use small editorial labels such as:
+
+01 / SERVICES
+
+02 / CAPABILITIES
+
+03 / SELECTED WORK
+
+04 / OUR PROCESS
+
+This creates a premium editorial feel.
+
+Use them sparingly.
+
+---
+
+# 67. VISUAL LANGUAGE
+
+Develop a recognizable Aruvixa visual language around:
+
+- dark navy
+- electric blue
+- subtle grid
+- digital nodes
+- precise lines
+- rounded technical panels
+- subtle glow
+- editorial typography
+- structured layouts
+
+Think:
+
+**"precision technology"**
+
+not:
+
+**"sci-fi gaming".**
+
+---
+
+# 68. HOME PAGE STRUCTURE
+
+Use this approximate structure:
+
+Navbar
+
+Hero
+
+Trust / capability strip
+
+Services
+
+Why Aruvixa
+
+AI / technology visual section
+
+Selected Works
+
+Process
+
+Capabilities / technology
+
+FAQ
+
+Final CTA
+
+Footer
+
+Do not force every section into cards.
+
+Create visual rhythm.
+
+---
+
+# 69. SECTION TRANSITIONS
+
+Sections should visually flow into each other.
+
+Use:
+
+- background changes
+- subtle gradients
+- border lines
+- large typography
+- whitespace
+
+Avoid obvious section boxes.
+
+The page should feel like one coherent experience.
+
+---
+
+# 70. DESIGN QUALITY BAR
+
+Before considering the redesign complete, ask:
+
+Would this website look credible if presented to:
+
+- a startup founder?
+- a manufacturing company?
+- an SME?
+- an enterprise client?
+- an investor?
+- a CTO?
+- a marketing head?
+
+If not, improve it.
+
+---
+
+# 71. FINAL QA
+
+After implementation, inspect every route.
+
+Check:
+
+Desktop:
+
+1920px
+
+1440px
+
+1280px
+
+1024px
+
+Tablet:
+
+820px
+
+768px
+
+Mobile:
+
+414px
+
+390px
+
+375px
+
+360px
+
+Verify:
+
+- no horizontal overflow
+- no broken layout
+- no missing images
+- no console errors
+- no broken routes
+- no inaccessible controls
+- no fake content
+- no broken dark mode
+- no theme flash
+- no animation overflow
+- no overlapping fixed buttons
+- no unreadable text
+- no broken forms
+
+---
+
+# 72. IMPORTANT IMPLEMENTATION RULE
+
+Do not merely describe what should be changed.
+
+**Actually change the existing source files.**
+
+Do not stop at:
+
+"Here is what I recommend."
+
+Instead:
+
+1. inspect
+2. plan
+3. implement
+4. refactor
+5. verify
+6. improve
+
+---
+
+# 73. CODE QUALITY
+
+Keep:
+
+React
+
+Vite
+
+TypeScript
+
+Tailwind CSS
+
+Framer Motion
+
+React Router
+
+lucide-react
+
+Do not migrate the project to another framework.
+
+Do not introduce unnecessary dependencies.
+
+Keep TypeScript strongly typed.
+
+Avoid:
+
+any
+
+unless absolutely unavoidable.
+
+Keep components maintainable.
+
+---
+
+# 74. FINAL DESIGN GOAL
+
+The final website should feel like:
+
+> **A premium Indian technology company that could confidently send this website to a serious business client.**
+
+It should communicate:
+
+"We understand technology."
+
+"We understand business."
+
+"We can build."
+
+"We can automate."
+
+"We can help you grow."
+
+"We take security seriously."
+
+The website should feel:
+
+**premium but not flashy  
+modern but not trendy-for-the-sake-of-trends  
+technical but understandable  
+minimal but not empty  
+animated but not distracting  
+dark but highly readable  
+professional but not boring**
+
+---
+
+# 75. MOST IMPORTANT INSTRUCTION
+
+Do not preserve poor UI just because it already exists.
+
+Preserve the **functionality and useful content**.
+
+Redesign the **presentation completely where necessary**.
+
+If an existing section is visually weak:
+
+rebuild its layout.
+
+If an existing component is repetitive:
+
+refactor it.
+
+If an existing animation is excessive:
+
+replace it.
+
+If an existing card looks generic:
+
+redesign it.
+
+If the mobile layout is poor:
+
+rework it specifically for mobile.
+
+If the homepage feels like a template:
+
+change the composition.
+
+The result must look intentionally designed.
+
+---
+
+# 76. START NOW
+
+Start by:
+
+1. Inspecting the existing project.
+2. Understanding its current architecture.
+3. Identifying the highest-impact UI problems.
+4. Creating/refining the design token system.
+5. Redesigning the global layout.
+6. Redesigning the navbar.
+7. Redesigning the hero.
+8. Redesigning the homepage sections.
+9. Updating reusable components.
+10. Ensuring dark mode is excellent.
+11. Ensuring mobile is excellent.
+12. Then propagate the design system consistently across all pages.
+
+Do not ask me questions.
+
+Make the design decisions yourself.
+
+**Build the redesigned production-quality Aruvixa Tech Solutions website now.**
