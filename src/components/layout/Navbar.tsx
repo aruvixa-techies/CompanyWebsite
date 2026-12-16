@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import {
@@ -9,8 +9,10 @@ import {
   Megaphone,
   Menu,
   MessageCircle,
+  Moon,
   Phone,
   ShieldCheck,
+  Sun,
   X,
 } from 'lucide-react';
 import { COMPANY } from '../../config/company';
@@ -40,7 +42,16 @@ export function Navbar() {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
   const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
+  const [darkMode, setDarkMode] = useState(
+    () => typeof window !== 'undefined' && window.localStorage.getItem('aruvixa-theme') === 'dark'
+  );
   const dropdownRef = useRef<HTMLDivElement>(null);
+
+  useLayoutEffect(() => {
+    document.documentElement.classList.toggle('dark', darkMode);
+    document.documentElement.style.colorScheme = darkMode ? 'dark' : 'light';
+    window.localStorage.setItem('aruvixa-theme', darkMode ? 'dark' : 'light');
+  }, [darkMode]);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 16);
@@ -230,6 +241,20 @@ export function Navbar() {
               <span>{COMPANY.phoneDisplay}</span>
             </a>
 
+            <button
+              type="button"
+              onClick={() => setDarkMode((enabled) => !enabled)}
+              aria-label={darkMode ? 'Switch to light theme' : 'Switch to dark theme'}
+              aria-pressed={darkMode}
+              className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#E2E8F0] bg-white/80 text-[#475569] transition-colors hover:bg-[#F1F5F9] dark:border-white/[0.08] dark:bg-[#0D1728]/80 dark:text-[#F8FAFC] dark:hover:bg-white/[0.08]"
+            >
+              {darkMode ? (
+                <Sun className="h-4 w-4" aria-hidden="true" />
+              ) : (
+                <Moon className="h-4 w-4" aria-hidden="true" />
+              )}
+            </button>
+
             <Link
               to="/contact"
               className="hidden sm:inline-flex items-center justify-center px-4 py-2 min-h-[40px] lg:min-h-[42px] rounded-xl bg-[#1664F5] dark:bg-[#3B82F6] hover:bg-[#2563EB] text-white text-xs sm:text-sm font-semibold shadow-sm shadow-[#3B82F6]/20 transition-all duration-150 whitespace-nowrap shrink-0"
@@ -273,13 +298,13 @@ export function Navbar() {
               animate={shouldReduceMotion ? { opacity: 1 } : { x: 0 }}
               exit={shouldReduceMotion ? { opacity: 0 } : { x: '100%' }}
               transition={{ type: 'spring', damping: 32, stiffness: 340 }}
-              className="fixed top-0 right-0 bottom-0 w-full max-w-xs bg-white text-[#0A1F44] border-l border-[#E2E8F0] shadow-2xl flex flex-col"
+              className="fixed top-0 right-0 bottom-0 w-full max-w-xs bg-white text-[#0A1F44] border-l border-[#E2E8F0] shadow-2xl flex flex-col dark:bg-[#0D1728] dark:text-[#F8FAFC] dark:border-white/[0.08]"
             >
-              <div className="h-16 px-5 flex items-center justify-between border-b border-[#E2E8F0]">
+              <div className="h-16 px-5 flex items-center justify-between border-b border-[#E2E8F0] dark:border-white/[0.08]">
                 <Link
                   to="/"
                   onClick={() => setDrawerOpen(false)}
-                  className="inline-flex items-center gap-2.5 text-lg font-bold tracking-tight text-[#0A1F44]"
+                  className="inline-flex items-center gap-2.5 text-lg font-bold tracking-tight text-[#0A1F44] dark:text-[#F8FAFC]"
                 >
                   <Logo variant="drawer" />
                 </Link>
@@ -287,7 +312,7 @@ export function Navbar() {
                   type="button"
                   onClick={() => setDrawerOpen(false)}
                   aria-label="Close navigation menu"
-                  className="inline-flex items-center justify-center w-11 h-11 rounded-xl text-[#475569] hover:text-[#0A1F44] hover:bg-[#F1F5F9]"
+                  className="inline-flex items-center justify-center w-11 h-11 rounded-xl text-[#475569] hover:text-[#0A1F44] hover:bg-[#F1F5F9] dark:text-[#94A3B8] dark:hover:text-white dark:hover:bg-white/[0.06]"
                 >
                   <X className="w-5 h-5" aria-hidden="true" />
                 </button>
@@ -300,8 +325,8 @@ export function Navbar() {
                   className={({ isActive }) =>
                     `flex items-center min-h-[44px] px-3.5 rounded-xl text-base font-semibold transition-colors ${
                       isActive
-                        ? 'bg-[#EAF1FF] text-[#1664F5]'
-                          : 'text-[#334155] hover:bg-[#F1F5F9]'
+                        ? 'bg-[#EAF1FF] text-[#1664F5] dark:bg-[#1E3A5F] dark:text-[#93C5FD]'
+                        : 'text-[#334155] hover:bg-[#F1F5F9] dark:text-[#CBD5E1] dark:hover:bg-white/[0.06]'
                     }`
                   }
                 >
@@ -315,8 +340,8 @@ export function Navbar() {
                     onClick={() => setMobileServicesOpen((prev) => !prev)}
                     className={`w-full flex items-center justify-between min-h-[44px] px-3.5 rounded-xl text-base font-semibold transition-colors ${
                       isServicesActive
-                        ? 'bg-[#EAF1FF] text-[#1664F5]'
-                          : 'text-[#334155] hover:bg-[#F1F5F9]'
+                        ? 'bg-[#EAF1FF] text-[#1664F5] dark:bg-[#1E3A5F] dark:text-[#93C5FD]'
+                        : 'text-[#334155] hover:bg-[#F1F5F9] dark:text-[#CBD5E1] dark:hover:bg-white/[0.06]'
                     }`}
                   >
                     <span>Services</span>
@@ -329,10 +354,10 @@ export function Navbar() {
                   </button>
 
                   {mobileServicesOpen && (
-                    <div className="mt-1 ml-3 pl-3 border-l border-[#E2E8F0] space-y-1">
+                    <div className="mt-1 ml-3 pl-3 border-l border-[#E2E8F0] space-y-1 dark:border-white/[0.1]">
                       <Link
                         to="/services"
-                        className="flex items-center min-h-[44px] px-3 rounded-lg text-sm font-medium text-[#64748B] hover:text-[#0A1F44]"
+                        className="flex items-center min-h-[44px] px-3 rounded-lg text-sm font-medium text-[#64748B] hover:text-[#0A1F44] dark:text-[#94A3B8] dark:hover:text-white"
                       >
                         All Services
                       </Link>
@@ -340,7 +365,7 @@ export function Navbar() {
                         <Link
                           key={service.id}
                           to={`/services/${service.slug}`}
-                          className="flex items-center gap-2.5 min-h-[44px] px-3 rounded-lg text-sm font-medium text-[#64748B] hover:text-[#0A1F44]"
+                          className="flex items-center gap-2.5 min-h-[44px] px-3 rounded-lg text-sm font-medium text-[#64748B] hover:text-[#0A1F44] dark:text-[#94A3B8] dark:hover:text-white"
                         >
                           <span
                             className="w-2 h-2 rounded-full shrink-0"
@@ -361,8 +386,8 @@ export function Navbar() {
                     className={({ isActive }) =>
                       `flex items-center min-h-[44px] px-3.5 rounded-xl text-base font-semibold transition-colors ${
                         isActive
-                          ? 'bg-[#EAF1FF] text-[#1664F5]'
-                            : 'text-[#334155] hover:bg-[#F1F5F9]'
+                          ? 'bg-[#EAF1FF] text-[#1664F5] dark:bg-[#1E3A5F] dark:text-[#93C5FD]'
+                          : 'text-[#334155] hover:bg-[#F1F5F9] dark:text-[#CBD5E1] dark:hover:bg-white/[0.06]'
                       }`
                     }
                   >
@@ -371,11 +396,11 @@ export function Navbar() {
                 ))}
               </div>
 
-              <div className="p-4 border-t border-[#E2E8F0] space-y-2.5">
+              <div className="p-4 border-t border-[#E2E8F0] space-y-2.5 dark:border-white/[0.08]">
                 <div className="grid grid-cols-2 gap-2.5">
                   <a
                     href={COMPANY.phoneHref}
-                    className="flex items-center justify-center gap-2 min-h-[44px] rounded-xl border border-[#E2E8F0] bg-white text-xs font-semibold text-[#0A1F44] tabular-nums"
+                    className="flex items-center justify-center gap-2 min-h-[44px] rounded-xl border border-[#E2E8F0] bg-white text-xs font-semibold text-[#0A1F44] tabular-nums dark:border-white/[0.1] dark:bg-[#101C30] dark:text-[#F8FAFC]"
                   >
                     <Phone className="w-4 h-4 text-[#3B82F6]" aria-hidden="true" />
                     <span>Call</span>
@@ -384,7 +409,7 @@ export function Navbar() {
                     href={whatsappLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center justify-center gap-2 min-h-[44px] rounded-xl border border-[#E2E8F0] bg-white text-xs font-semibold text-[#0A1F44]"
+                    className="flex items-center justify-center gap-2 min-h-[44px] rounded-xl border border-[#E2E8F0] bg-white text-xs font-semibold text-[#0A1F44] dark:border-white/[0.1] dark:bg-[#101C30] dark:text-[#F8FAFC]"
                   >
                     <MessageCircle className="w-4 h-4 text-[#10B981]" aria-hidden="true" />
                     <span>WhatsApp</span>

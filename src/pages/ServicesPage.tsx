@@ -49,12 +49,12 @@ export default function ServicesPage() {
                   <article className="group h-full rounded-2xl bg-white dark:bg-[#101C30] border border-[#E2E8F0] dark:border-white/[0.08] hover:border-slate-300 dark:hover:border-white/[0.18] p-7 sm:p-9 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1">
                     <div>
                       {service.image && (
-                        <div className="mb-6 aspect-[16/9] overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] dark:border-white/[0.08] dark:bg-[#08111F]">
+                        <div className="mb-6 flex h-48 items-center justify-center">
                           <img
                             src={service.image}
                             alt={`${service.title} visual`}
                             loading="lazy"
-                            className="h-full w-full object-contain"
+                            className="max-h-full max-w-full rounded-xl border border-[#E2E8F0] dark:border-white/[0.08]"
                           />
                         </div>
                       )}
@@ -68,7 +68,7 @@ export default function ServicesPage() {
                         >
                           <Icon className="w-6 h-6" aria-hidden="true" />
                         </span>
-                        <span className="text-xs font-mono text-[#64748B]">
+                        <span className="text-xs font-mono text-[#64748B] dark:text-[#94A3B8]">
                           0{idx + 1} · Capability
                         </span>
                       </div>

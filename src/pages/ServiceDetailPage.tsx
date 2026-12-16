@@ -120,13 +120,11 @@ export default function ServiceDetailPage() {
             </div>
 
             {service.image && (
-              <div className="overflow-hidden rounded-3xl border border-[#E2E8F0] bg-[#F8FAFC] dark:border-white/[0.08] dark:bg-[#08111F]">
-                <img
-                  src={service.image}
-                  alt={`${service.title} visual`}
-                  className="aspect-[16/10] w-full object-contain"
-                />
-              </div>
+              <img
+                src={service.image}
+                alt={`${service.title} visual`}
+                className="mx-auto block max-h-[460px] max-w-full rounded-3xl border border-[#E2E8F0] dark:border-white/[0.08]"
+              />
             )}
           </div>
         </Container>

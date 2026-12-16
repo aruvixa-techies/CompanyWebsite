@@ -18,7 +18,7 @@ export function Layout() {
   }, [pathname]);
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F8FAFC] text-[#0A1F44]">
+    <div className="min-h-screen flex flex-col bg-[#F8FAFC] text-[#0A1F44] dark:bg-[#050914] dark:text-[#F8FAFC]">
       <ScrollProgress />
 
       <a

@@ -26,6 +26,19 @@
   --grid-line: rgba(10, 31, 68, 0.05);
 }
 
+:root.dark {
+  color-scheme: dark;
+  --bg-primary: #050914;
+  --bg-secondary: #08111F;
+  --surface-elevated: #0D1728;
+  --surface-card: #101C30;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+  --grid-line: rgba(248, 250, 252, 0.05);
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;

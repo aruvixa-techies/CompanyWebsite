@@ -2,7 +2,7 @@
  * HOW TO REPLACE THIS LOGO LATER IN VS CODE:
  * 1. Drop your brand logo PNG at: /public/logo.png
  *    (Vite serves files in /public at the root URL "/logo.png").
- * 2. Use the same supplied logo on every page surface; this site uses a light theme.
+ * 2. Use the same supplied logo on every page surface.
  * 3. If /public/logo.png is not present yet, the header/drawer renders the clean
  *    short wordmark "Aruvixa" with a Cloud icon fallback, and the footer renders
  *    the full "ARUVIXA TECH SOLUTIONS" wordmark so the UI never looks broken.
@@ -35,10 +35,10 @@ export function Logo({ variant = 'header', className = '' }: LogoProps) {
           decoding="async"
         />
         <span className="flex flex-col leading-tight">
-          <span className="text-sm font-bold tracking-tight text-[#0A1F44] sm:text-base">
+          <span className="text-sm font-bold tracking-tight text-[#0A1F44] sm:text-base dark:text-[#F8FAFC]">
             {COMPANY.shortName}
           </span>
-          <span className="mt-0.5 text-[9px] font-semibold uppercase tracking-[0.18em] text-[#64748B]">
+          <span className="mt-0.5 text-[9px] font-semibold uppercase tracking-[0.18em] text-[#64748B] dark:text-[#94A3B8]">
             Tech Solutions
           </span>
         </span>
@@ -63,11 +63,11 @@ export function Logo({ variant = 'header', className = '' }: LogoProps) {
         <Cloud className="w-4 h-4" strokeWidth={2.2} />
       </span>
       {isCompactHeader ? (
-        <span className="text-lg font-bold tracking-tight leading-none text-[#0A1F44]">
+        <span className="text-lg font-bold tracking-tight leading-none text-[#0A1F44] dark:text-[#F8FAFC]">
           {COMPANY.shortName}
         </span>
       ) : (
-        <span className="text-sm sm:text-base font-bold tracking-tight leading-none text-[#0A1F44]">
+        <span className="text-sm sm:text-base font-bold tracking-tight leading-none text-[#0A1F44] dark:text-[#F8FAFC]">
           ARUVIXA TECH SOLUTIONS
         </span>
       )}
