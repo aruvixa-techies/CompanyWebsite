@@ -1,5 +1,8 @@
 import { useState } from 'react';
 import { ArrowRight, CheckCircle2, Loader2 } from 'lucide-react';
+import { validatePhoneNumberLength } from 'libphonenumber-js';
+import PhoneInput, { isPossiblePhoneNumber } from 'react-phone-number-input';
+import flags from 'react-phone-number-input/flags';
 import { SERVICES } from '../../data/services';
 import { sendLead } from '../../utils/lead';
 
@@ -45,6 +48,11 @@ export function ContactForm({
 
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) {
       setError('Please enter a valid email address.');
+      return;
+    }
+
+    if (!isPossiblePhoneNumber(form.phone)) {
+      setError('Please enter a valid phone number for the selected country.');
       return;
     }
 
@@ -132,14 +140,31 @@ export function ContactForm({
           >
             Phone / WhatsApp
           </label>
-          <input
+          <PhoneInput
             id={`${sourcePage}-phone`}
-            type="tel"
+            name="phone"
             required
-            value={form.phone}
-            onChange={(e) => setForm({ ...form, phone: e.target.value })}
-            className={inputClass}
-            placeholder="+91 ..."
+            type="tel"
+            inputMode="numeric"
+            defaultCountry="IN"
+            international
+            countryCallingCodeEditable={false}
+            limitMaxLength
+            flags={flags}
+            value={form.phone || undefined}
+            onChange={(phone) => {
+              let nextPhone = phone ?? '';
+              while (
+                nextPhone &&
+                validatePhoneNumberLength(nextPhone) === 'TOO_LONG'
+              ) {
+                nextPhone = nextPhone.slice(0, -1);
+              }
+              setForm((current) => ({ ...current, phone: nextPhone }));
+            }}
+            countrySelectProps={{ 'aria-label': 'Select country calling code' }}
+            className="phone-field"
+            placeholder="Enter phone number"
           />
         </div>
       </div>

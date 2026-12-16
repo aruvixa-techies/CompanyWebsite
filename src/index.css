@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "react-phone-number-input/style.css";
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
@@ -37,6 +38,65 @@
   --text-secondary: #CBD5E1;
   --text-muted: #94A3B8;
   --grid-line: rgba(248, 250, 252, 0.05);
+}
+
+.phone-field {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0 0.875rem;
+  border: 1px solid #E2E8F0;
+  border-radius: 0.75rem;
+  background-color: #F8FAFC;
+  color: #0A1F44;
+  transition: border-color 150ms, box-shadow 150ms;
+}
+
+.dark .phone-field {
+  border-color: rgba(255, 255, 255, 0.1);
+  background-color: #08111F;
+  color: #F8FAFC;
+}
+
+.phone-field:focus-within {
+  border-color: #3B82F6;
+  box-shadow: 0 0 0 2px rgb(59 130 246 / 15%);
+}
+
+.phone-field .PhoneInputCountry {
+  margin-right: 0.25rem;
+}
+
+.phone-field .PhoneInputCountryIcon {
+  width: 1.25rem;
+  height: 0.875rem;
+}
+
+.phone-field .PhoneInputCountrySelectArrow {
+  border-color: currentColor;
+}
+
+.phone-field .PhoneInputInput {
+  width: 100%;
+  min-height: 42px;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 0.875rem;
+}
+
+.phone-field .PhoneInputInput::placeholder {
+  color: #64748B;
+  opacity: 1;
+}
+
+.dark .phone-field .PhoneInputInput::placeholder {
+  color: #94A3B8;
 }
 
 @layer base {
