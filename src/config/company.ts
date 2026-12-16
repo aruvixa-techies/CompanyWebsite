@@ -30,9 +30,10 @@ export const COMPANY = {
     youtube: 'https://www.youtube.com/@aruvixatech',
   },
   /**
-   * Configure VITE_LEAD_ENDPOINT in your .env file (compatible with Web3Forms,
-   * Formspree, or a Google Apps Script Web App URL for Google Sheets).
+   * Web3Forms is the default enquiry provider. Override VITE_LEAD_ENDPOINT
+   * only when using a different compatible endpoint.
    */
-  leadEndpoint: import.meta.env.VITE_LEAD_ENDPOINT ?? '',
+  leadEndpoint:
+    import.meta.env.VITE_LEAD_ENDPOINT ?? 'https://api.web3forms.com/submit',
   web3formsAccessKey: import.meta.env.VITE_WEB3FORMS_KEY ?? '',
 } as const;
